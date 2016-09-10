@@ -10,6 +10,8 @@
 
 * [有关延续传递](https://segmentfault.com/a/1190000005682123)  
 
+* [Scheme Continuation 三部曲（一）——深入理解 Continuation](http://blog.sina.com.cn/s/blog_4dff871201018wtz.html)
+
 **一个简单的例子，阶乘**  
 ```scheme
 (define (factorial-cps n k)
